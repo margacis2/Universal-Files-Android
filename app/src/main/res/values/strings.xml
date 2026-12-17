@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Universal Files</string>
+    <string name="tagline">Open-source gateway to Android system storage</string>
+</resources>

@@ -1,0 +1,30 @@
+# Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Build outputs
+build/
+app/build/
+*/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores and secrets
+*.jks
+*.keystore
+keystore.properties
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
